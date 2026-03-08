@@ -1,0 +1,19 @@
+{
+  "name": "@co2-impact/playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@co2-impact/sdk": "file:../sdk",
+    "@co2-impact/vehicle": "file:..",
+    "@nuxtjs/i18n": "^10.2.3",
+    "@unocss/nuxt": "latest",
+    "nuxt": "^4.3.1",
+    "unocss": "latest"
+  }
+}

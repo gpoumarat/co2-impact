@@ -10,7 +10,7 @@
         v-for="(calc, key) in calculators"
         :key="key"
         :to="calc.to"
-        class="card-hover block"
+        class="bg-white rounded border border-agora-border shadow-sm p-6 hover:shadow-md hover:border-agora-blue/30 transition-all cursor-pointer block"
       >
         <div class="text-base font-semibold text-agora-dark mb-1">{{ $t(`index.calculators.${key}.label`) }}</div>
         <div class="text-sm text-agora-muted">{{ $t(`index.calculators.${key}.description`) }}</div>

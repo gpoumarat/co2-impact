@@ -13,33 +13,33 @@
 
     <div class="bg-white rounded-lg border border-agora-border p-6">
       <form @submit.prevent="calculate">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
-          <div>
-            <label class="label">{{ $t('realEstate.propertyType') }}</label>
-            <select v-model="form.propertyType" class="input" required>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+          <div class="p-2">
+            <label class="block text-xs font-semibold text-agora-dark uppercase tracking-wide mb-1.5">{{ $t('realEstate.propertyType') }}</label>
+            <select v-model="form.propertyType" class="w-full border border-agora-border rounded px-3 py-2.5 text-sm text-agora-dark bg-white placeholder-agora-medMuted focus:outline-none focus:ring-2 focus:ring-agora-blue focus:border-transparent transition-colors" required>
               <option value="" disabled>{{ $t('common.selectPlaceholder') }}</option>
               <option v-for="t in propertyTypes" :key="t" :value="t">{{ labelFor('realEstateType', t) }}</option>
             </select>
           </div>
-          <div>
-            <label class="label">{{ $t('realEstate.surface') }}</label>
-            <input v-model.number="form.surfaceM2" type="number" class="input" min="1" max="2000" :placeholder="$t('realEstate.surfacePlaceholder')" required />
+         <div class="p-2">
+            <label class="block text-xs font-semibold text-agora-dark uppercase tracking-wide mb-1.5">{{ $t('realEstate.surface') }}</label>
+            <input v-model.number="form.surfaceM2" type="number" class="w-full border border-agora-border rounded px-3 py-2.5 text-sm text-agora-dark bg-white placeholder-agora-medMuted focus:outline-none focus:ring-2 focus:ring-agora-blue focus:border-transparent transition-colors" min="1" max="2000" :placeholder="$t('realEstate.surfacePlaceholder')" required />
           </div>
 
-          <div>
-            <label class="label">{{ $t('realEstate.dpeLabel') }}</label>
-            <select v-model="form.dpeLabel" class="input" required>
+          <div class="p-2">
+            <label class="block text-xs font-semibold text-agora-dark uppercase tracking-wide mb-1.5">{{ $t('realEstate.dpeLabel') }}</label>
+            <select v-model="form.dpeLabel" class="w-full border border-agora-border rounded px-3 py-2.5 text-sm text-agora-dark bg-white placeholder-agora-medMuted focus:outline-none focus:ring-2 focus:ring-agora-blue focus:border-transparent transition-colors" required>
               <option value="" disabled>{{ $t('common.selectPlaceholder') }}</option>
               <option v-for="d in dpeLabels" :key="d" :value="d">{{ d }}</option>
             </select>
           </div>
-          <div>
-            <label class="label">{{ $t('realEstate.yearOfConstruction') }}</label>
-            <input v-model.number="form.yearOfConstruction" type="number" class="input" :min="1900" :max="currentYear" :placeholder="$t('realEstate.yearPlaceholder')" required />
+          <div class="p-2">
+            <label class="block text-xs font-semibold text-agora-dark uppercase tracking-wide mb-1.5">{{ $t('realEstate.yearOfConstruction') }}</label>
+            <input v-model.number="form.yearOfConstruction" type="number" class="w-full border border-agora-border rounded px-3 py-2.5 text-sm text-agora-dark bg-white placeholder-agora-medMuted focus:outline-none focus:ring-2 focus:ring-agora-blue focus:border-transparent transition-colors" :min="1900" :max="currentYear" :placeholder="$t('realEstate.yearPlaceholder')" required />
           </div>
         </div>
 
-        <button type="submit" class="btn-primary w-full" :disabled="loading">
+        <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded font-semibold cursor-pointer transition-all duration-150 text-sm focus:outline-none focus:ring-2 focus:ring-offset-2 bg-agora-gold text-agora-dark hover:bg-agora-goldDark focus:ring-agora-gold disabled:opacity-50 disabled:cursor-not-allowed w-full" :disabled="loading">
           <span v-if="loading">{{ $t('common.calculating') }}</span>
           <span v-else>{{ $t('common.calculate') }}</span>
         </button>

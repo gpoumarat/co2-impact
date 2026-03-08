@@ -11,7 +11,7 @@
       <p class="text-sm text-agora-muted">{{ $t('catalog.subtitle') }}</p>
     </div>
 
-    <div v-if="loading" class="card text-center py-16 text-agora-muted">
+    <div v-if="loading" class="bg-white rounded border border-agora-border shadow-sm p-6 text-center py-16 text-agora-muted">
       <p class="text-2xl mb-2">⏳</p>
       <p class="text-sm">{{ $t('catalog.loading') }}</p>
     </div>
@@ -23,7 +23,7 @@
 
     <div v-else-if="catalog" class="space-y-4">
       <!-- Vehicle -->
-      <div class="card">
+      <div class="bg-white rounded border border-agora-border shadow-sm p-6">
         <div class="flex items-center gap-3 mb-5 pb-4 border-b border-agora-border">
           <div>
             <p class="text-sm font-bold text-agora-dark">{{ $t('catalog.sections.vehicle.title') }}</p>
@@ -32,7 +32,7 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <div>
-            <p class="section-title">{{ $t('catalog.sections.vehicle.categories') }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.vehicle.categories') }}</p>
             <div class="flex flex-wrap gap-1.5">
               <span v-for="c in catalog.vehicle.categories" :key="c" class="px-2 py-1 bg-agora-bg border border-agora-border rounded text-xs text-agora-dark">
                 <span class="font-mono text-agora-muted">{{ c }}</span>
@@ -41,16 +41,16 @@
             </div>
           </div>
           <div>
-            <p class="section-title">{{ $t('catalog.sections.vehicle.fuels') }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.vehicle.fuels') }}</p>
             <div class="flex flex-wrap gap-1.5">
-              <span v-for="f in catalog.vehicle.fuelTypes" :key="f" class="badge badge-green">{{ labelFor('fuelType', f) }}</span>
+              <span v-for="f in catalog.vehicle.fuelTypes" :key="f" class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-green-100 text-green-700">{{ labelFor('fuelType', f) }}</span>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Items -->
-      <div class="card">
+      <div class="bg-white rounded border border-agora-border shadow-sm p-6">
         <div class="flex items-center gap-3 mb-5 pb-4 border-b border-agora-border">
           <div>
             <p class="text-sm font-bold text-agora-dark">{{ $t('catalog.sections.items.title') }}</p>
@@ -58,13 +58,13 @@
           </div>
         </div>
         <div class="mb-5">
-          <p class="section-title">{{ $t('catalog.sections.items.conditions') }}</p>
+          <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.items.conditions') }}</p>
           <div class="flex flex-wrap gap-1.5">
-            <span v-for="c in catalog.items.conditions" :key="c" class="badge badge-blue">{{ labelFor('itemCondition', c) }}</span>
+            <span v-for="c in catalog.items.conditions" :key="c" class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-agora-blue text-white">{{ labelFor('itemCondition', c) }}</span>
           </div>
         </div>
         <div>
-          <p class="section-title">{{ $t('catalog.sections.items.domainsAndTypes') }}</p>
+          <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.items.domainsAndTypes') }}</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div v-for="domain in catalog.items.domains" :key="domain" class="p-3 rounded border border-agora-border bg-agora-bg">
               <p class="text-xs font-bold uppercase tracking-wide mb-2 text-agora-dark">{{ labelFor('itemDomain', domain) }}</p>
@@ -84,7 +84,7 @@
       </div>
 
       <!-- Real Estate -->
-      <div class="card">
+      <div class="bg-white rounded border border-agora-border shadow-sm p-6">
         <div class="flex items-center gap-3 mb-5 pb-4 border-b border-agora-border">
           <div>
             <p class="text-sm font-bold text-agora-dark">{{ $t('catalog.sections.realEstate.title') }}</p>
@@ -93,18 +93,18 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <div>
-            <p class="section-title">{{ $t('catalog.sections.realEstate.propertyTypes') }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.realEstate.propertyTypes') }}</p>
             <div class="flex flex-wrap gap-1.5">
               <span v-for="t in catalog.realEstate.propertyTypes" :key="t" class="px-2 py-1 bg-agora-bg border border-agora-border rounded text-xs text-agora-dark">{{ labelFor('realEstateType', t) }}</span>
             </div>
           </div>
           <div>
-            <p class="section-title">{{ $t('catalog.sections.realEstate.dpe') }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.realEstate.dpe') }}</p>
             <div class="flex flex-wrap gap-1.5">
               <span
                 v-for="d in catalog.realEstate.dpeLabels"
                 :key="d"
-                class="badge"
+                class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide"
                 :class="dpeClass(d)"
               >{{ d }}</span>
             </div>
@@ -113,7 +113,7 @@
       </div>
 
       <!-- Machinery -->
-      <div v-if="catalog.machinery" class="card">
+      <div v-if="catalog.machinery" class="bg-white rounded border border-agora-border shadow-sm p-6">
         <div class="flex items-center gap-3 mb-5 pb-4 border-b border-agora-border">
           <div>
             <p class="text-sm font-bold text-agora-dark">{{ $t('catalog.sections.machinery.title') }}</p>
@@ -122,7 +122,7 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <div>
-            <p class="section-title">{{ $t('catalog.sections.machinery.categories') }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.machinery.categories') }}</p>
             <div class="flex flex-wrap gap-1.5">
               <span v-for="c in catalog.machinery.categories" :key="c" class="px-2 py-1 bg-agora-bg border border-agora-border rounded text-xs text-agora-dark">
                 <span class="font-mono text-agora-muted">{{ c }}</span>
@@ -131,9 +131,9 @@
             </div>
           </div>
           <div>
-            <p class="section-title">{{ $t('catalog.sections.machinery.fuels') }}</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('catalog.sections.machinery.fuels') }}</p>
             <div class="flex flex-wrap gap-1.5">
-              <span v-for="f in catalog.machinery.fuelTypes" :key="f" class="badge badge-orange">{{ labelFor('machineryFuelType', f) }}</span>
+              <span v-for="f in catalog.machinery.fuelTypes" :key="f" class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-bold uppercase tracking-wide bg-agora-orangeLight text-agora-orange border border-agora-orange/20">{{ labelFor('machineryFuelType', f) }}</span>
             </div>
           </div>
         </div>
@@ -165,14 +165,14 @@ onMounted(async () => {
 
 function dpeClass(label: string): string {
   const map: Record<string, string> = {
-    A: 'badge-green',
-    B: 'badge-green',
-    C: 'badge-blue',
-    D: 'badge-blue',
-    E: 'badge-orange',
-    F: 'badge-orange',
+    A: 'bg-green-100 text-green-700',
+    B: 'bg-green-100 text-green-700',
+    C: 'bg-agora-blue text-white',
+    D: 'bg-agora-blue text-white',
+    E: 'bg-agora-orangeLight text-agora-orange border border-agora-orange/20',
+    F: 'bg-agora-orangeLight text-agora-orange border border-agora-orange/20',
     G: 'bg-red-50 text-red-700 border border-red-200',
   };
-  return map[label] ?? 'badge-gray';
+  return map[label] ?? 'bg-gray-100 text-gray-600';
 }
 </script>

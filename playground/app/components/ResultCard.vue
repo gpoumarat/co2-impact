@@ -39,7 +39,7 @@
 
       <!-- Equivalences -->
       <div>
-        <p class="section-title">{{ $t('result.equivalences') }}</p>
+        <p class="text-xs font-bold uppercase tracking-widest text-agora-muted mb-3">{{ $t('result.equivalences') }}</p>
         <div class="grid grid-cols-2 gap-3">
           <div
             v-for="eq in equivalences"
