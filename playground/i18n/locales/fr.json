@@ -1,0 +1,238 @@
+{
+  "app": {
+    "topBar": "Playground de l'API CO2 Impact — Données ADEME Base Carbone",
+    "apiActive": "API active",
+    "apiHealth": "Santé API",
+    "footer": {
+      "calculators": "Calculateurs",
+      "resources": "Ressources",
+      "catalog": "📚 Catalogue des valeurs",
+      "apiHealth": "🔌 Santé de l'API",
+      "openapi": "📄 OpenAPI Spec",
+      "copyright": "© {year} CO2 Impact — Playground",
+      "inspired": "Inspiré de"
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "vehicle": "Véhicule",
+    "item": "Objet",
+    "realEstate": "Immobilier",
+    "machinery": "Engins",
+    "catalog": "Catalogue"
+  },
+  "breadcrumb": {
+    "home": "Accueil"
+  },
+  "common": {
+    "calculate": "Calculer l'impact CO2 →",
+    "calculating": "⏳ Calcul en cours…",
+    "params": "Paramètres du calcul",
+    "yearOfManufacture": "Année de fabrication",
+    "fuelType": "Type de carburant",
+    "selectPlaceholder": "Sélectionner…",
+    "loading": "Chargement…"
+  },
+  "index": {
+    "badge": "♻ Économie circulaire",
+    "title": "Calculateur d'impact CO2",
+    "subtitle": "Estimez le CO2 économisé en achetant un bien d'occasion plutôt que neuf — véhicules, objets, immobilier, engins.",
+    "counters": {
+      "calculators": "Calculateurs",
+      "ademe": "Base Carbone"
+    },
+    "apiCard": {
+      "title": "API",
+      "loading": "chargement…",
+      "version": "Version {version}",
+      "connecting": "Connexion en cours…"
+    },
+    "ademeCard": {
+      "title": "ADEME Base Carbone",
+      "entries": "{count} entrées",
+      "mappings": "{count} mappings",
+      "loading": "Chargement du cache…"
+    },
+    "chooseCalculator": "Choisir un calculateur",
+    "calculate": "Calculer",
+    "calculators": {
+      "vehicle": { "label": "Véhicule", "description": "Voitures, motos, camions, bus" },
+      "item": { "label": "Objet", "description": "Électronique, mobilier, cycles" },
+      "realEstate": { "label": "Immobilier", "description": "Logements existants vs neuf" },
+      "machinery": { "label": "Engins", "description": "Tracteurs, engins de chantier" }
+    }
+  },
+  "vehicle": {
+    "title": "Calculateur Véhicule",
+    "subtitle": "CO2 économisé — véhicule d'occasion vs neuf. Voitures, motos, poids lourds, bus.",
+    "category": "Catégorie de véhicule",
+    "mileage": "Kilométrage actuel (km)",
+    "mileagePlaceholder": "ex: 80 000",
+    "yearPlaceholder": "ex: 2018",
+    "result": {
+      "remainingKmLabel": "Kilométrage restant",
+      "remainingKmSub": "Sur la durée de vie estimée"
+    }
+  },
+  "item": {
+    "title": "Calculateur Objet",
+    "subtitle": "Estimez le CO2 économisé en achetant un objet d'occasion plutôt que neuf.",
+    "domain": "Domaine",
+    "itemType": "Type d'objet",
+    "condition": "État",
+    "itemTypePlaceholderInit": "Sélectionnez un domaine",
+    "itemTypePlaceholderReady": "Choisir…",
+    "calculate": "Calculer",
+    "calculating": "Calcul en cours…",
+    "result": {
+      "remainingLifeLabel": "Durée de vie restante estimée",
+      "remainingLifeUnit": "ans"
+    }
+  },
+  "realEstate": {
+    "title": "Calculateur Immobilier",
+    "subtitle": "CO2 économisé — bien existant vs construction neuve.",
+    "propertyType": "Type de bien",
+    "surface": "Surface (m²)",
+    "surfacePlaceholder": "ex: 80",
+    "dpeLabel": "Étiquette DPE",
+    "yearOfConstruction": "Année de construction",
+    "yearPlaceholder": "ex: 1980",
+    "result": {
+      "annualCO2Label": "CO2 usage annuel",
+      "annualCO2Sub": "Énergie du bâtiment par an",
+      "annualCO2Unit": "kg CO2/an"
+    }
+  },
+  "machinery": {
+    "title": "Calculateur Engins",
+    "subtitle": "CO2 économisé — engin agricole ou de chantier d'occasion vs neuf.",
+    "category": "Catégorie d'engin",
+    "engineHours": "Heures moteur actuelles",
+    "engineHoursPlaceholder": "ex: 4 000",
+    "yearPlaceholder": "ex: 2016",
+    "result": {
+      "remainingHoursLabel": "Heures restantes",
+      "remainingHoursSub": "Durée de vie moteur",
+      "remainingYearsLabel": "Années restantes",
+      "remainingYearsSub": "Sur la durée de vie"
+    }
+  },
+  "catalog": {
+    "title": "Catalogue des valeurs",
+    "subtitle": "Référence de toutes les valeurs acceptées par l'API.",
+    "loading": "Chargement du catalogue…",
+    "sections": {
+      "vehicle": {
+        "title": "Véhicule",
+        "meta": "{categories} catégories · {fuels} carburants",
+        "categories": "Catégories",
+        "fuels": "Carburants"
+      },
+      "items": {
+        "title": "Objets",
+        "meta": "{domains} domaines · {conditions} états",
+        "conditions": "États",
+        "domainsAndTypes": "Domaines et types d'objets"
+      },
+      "realEstate": {
+        "title": "Immobilier",
+        "meta": "{types} types · {dpe} étiquettes DPE",
+        "propertyTypes": "Types de bien",
+        "dpe": "Étiquettes DPE"
+      },
+      "machinery": {
+        "title": "Engins",
+        "meta": "{categories} catégories · {fuels} carburants",
+        "categories": "Catégories",
+        "fuels": "Carburants"
+      }
+    }
+  },
+  "result": {
+    "manufacturingSaved": "CO2 économisé (fabrication)",
+    "impactLabel": "Impact",
+    "lifeRemaining": "Vie restante estimée",
+    "equivalences": "Équivalences CO2",
+    "usageRemaining": "CO2 usage restant",
+    "usageRemainingSub": "Sur la durée de vie restante",
+    "eq": {
+      "trees": "Arbres à planter",
+      "treesUnit": "arbres/an",
+      "car": "En voiture",
+      "flight": "Paris → New York",
+      "beef": "Équiv. bœuf"
+    },
+    "impact": {
+      "excellent": "très positif",
+      "good": "positif",
+      "moderate": "limité",
+      "low": "très limité"
+    },
+    "category": {
+      "excellent": "★ Excellent",
+      "good": "✓ Bon",
+      "moderate": "~ Modéré",
+      "low": "↓ Faible"
+    }
+  },
+  "enum": {
+    "vehicleCategory": {
+      "city_car": "Citadine",
+      "supermini": "Petite berline",
+      "compact": "Compacte",
+      "family": "Berline familiale",
+      "executive": "Grande berline",
+      "suv": "SUV compact",
+      "large_suv": "Grand SUV",
+      "coupe": "Coupé",
+      "convertible": "Cabriolet",
+      "van": "Fourgonnette",
+      "minivan": "Monospace",
+      "motorcycle": "Moto",
+      "scooter": "Scooter",
+      "moped": "Cyclomoteur",
+      "light_truck": "Porteur léger (3,5–7,5 t)",
+      "medium_truck": "Porteur moyen (7,5–19 t)",
+      "heavy_truck": "Porteur lourd (> 19 t)",
+      "semi_trailer": "Semi-remorque",
+      "minibus": "Minibus (9–16 places)",
+      "urban_bus": "Bus urbain",
+      "articulated_bus": "Bus articulé",
+      "coach": "Autocar",
+      "electric_bus": "Bus électrique"
+    },
+    "fuelType": {
+      "petrol": "Essence",
+      "diesel": "Diesel",
+      "electric": "Électrique",
+      "hybrid": "Hybride",
+      "lpg": "GPL / GNV",
+      "hydrogen": "Hydrogène"
+    },
+    "itemCondition": {
+      "good": "Bon état",
+      "fair": "État correct",
+      "worn": "Usé"
+    },
+    "machineryCategory": {
+      "compact_tractor": "Tracteur compact (< 80 ch)",
+      "medium_tractor": "Tracteur moyen (80–200 ch)",
+      "large_tractor": "Grand tracteur (> 200 ch)",
+      "combine_harvester": "Moissonneuse-batteuse",
+      "forage_harvester": "Ensileuse",
+      "sprayer": "Pulvérisateur automoteur",
+      "round_baler": "Presse à balles rondes",
+      "forklift": "Chariot élévateur",
+      "excavator": "Pelle mécanique",
+      "wheel_loader": "Chargeur sur pneus",
+      "bulldozer": "Bouteur",
+      "backhoe_loader": "Tractopelle",
+      "motor_grader": "Niveleuse"
+    },
+    "machineryFuelType": {
+      "diesel": "Diesel",
+      "electric": "Électrique"
+    }
+  }
+}

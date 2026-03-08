@@ -1,0 +1,238 @@
+{
+  "app": {
+    "topBar": "CO2 Impact API Playground — ADEME Carbon Database",
+    "apiActive": "API active",
+    "apiHealth": "API Health",
+    "footer": {
+      "calculators": "Calculators",
+      "resources": "Resources",
+      "catalog": "📚 Value catalog",
+      "apiHealth": "🔌 API Health",
+      "openapi": "📄 OpenAPI Spec",
+      "copyright": "© {year} CO2 Impact — Playground",
+      "inspired": "Inspired by"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "vehicle": "Vehicle",
+    "item": "Item",
+    "realEstate": "Real Estate",
+    "machinery": "Machinery",
+    "catalog": "Catalog"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "common": {
+    "calculate": "Calculate CO2 impact →",
+    "calculating": "⏳ Calculating…",
+    "params": "Calculation parameters",
+    "yearOfManufacture": "Year of manufacture",
+    "fuelType": "Fuel type",
+    "selectPlaceholder": "Select…",
+    "loading": "Loading…"
+  },
+  "index": {
+    "badge": "♻ Circular economy",
+    "title": "CO2 Impact Calculator",
+    "subtitle": "Estimate CO2 saved by buying second-hand instead of new — vehicles, items, real estate, machinery.",
+    "counters": {
+      "calculators": "Calculators",
+      "ademe": "Carbon Database"
+    },
+    "apiCard": {
+      "title": "API",
+      "loading": "loading…",
+      "version": "Version {version}",
+      "connecting": "Connecting…"
+    },
+    "ademeCard": {
+      "title": "ADEME Carbon Database",
+      "entries": "{count} entries",
+      "mappings": "{count} mappings",
+      "loading": "Loading cache…"
+    },
+    "chooseCalculator": "Choose a calculator",
+    "calculate": "Calculate",
+    "calculators": {
+      "vehicle": { "label": "Vehicle", "description": "Cars, motorbikes, trucks, buses" },
+      "item": { "label": "Item", "description": "Electronics, furniture, bikes" },
+      "realEstate": { "label": "Real Estate", "description": "Existing buildings vs new" },
+      "machinery": { "label": "Machinery", "description": "Tractors, construction equipment" }
+    }
+  },
+  "vehicle": {
+    "title": "Vehicle Calculator",
+    "subtitle": "CO2 saved — second-hand vehicle vs new. Cars, motorbikes, trucks, buses.",
+    "category": "Vehicle category",
+    "mileage": "Current mileage (km)",
+    "mileagePlaceholder": "e.g. 80,000",
+    "yearPlaceholder": "e.g. 2018",
+    "result": {
+      "remainingKmLabel": "Remaining mileage",
+      "remainingKmSub": "Over estimated lifespan"
+    }
+  },
+  "item": {
+    "title": "Item Calculator",
+    "subtitle": "Estimate CO2 saved by buying a second-hand item instead of new.",
+    "domain": "Domain",
+    "itemType": "Item type",
+    "condition": "Condition",
+    "itemTypePlaceholderInit": "Select a domain first",
+    "itemTypePlaceholderReady": "Select…",
+    "calculate": "Calculate",
+    "calculating": "Calculating…",
+    "result": {
+      "remainingLifeLabel": "Estimated remaining lifespan",
+      "remainingLifeUnit": "yrs"
+    }
+  },
+  "realEstate": {
+    "title": "Real Estate Calculator",
+    "subtitle": "CO2 saved — existing property vs new construction.",
+    "propertyType": "Property type",
+    "surface": "Surface area (m²)",
+    "surfacePlaceholder": "e.g. 80",
+    "dpeLabel": "Energy rating (DPE)",
+    "yearOfConstruction": "Year of construction",
+    "yearPlaceholder": "e.g. 1980",
+    "result": {
+      "annualCO2Label": "Annual usage CO2",
+      "annualCO2Sub": "Building energy per year",
+      "annualCO2Unit": "kg CO2/yr"
+    }
+  },
+  "machinery": {
+    "title": "Machinery Calculator",
+    "subtitle": "CO2 saved — second-hand agricultural or construction machinery vs new.",
+    "category": "Machinery category",
+    "engineHours": "Current engine hours",
+    "engineHoursPlaceholder": "e.g. 4,000",
+    "yearPlaceholder": "e.g. 2016",
+    "result": {
+      "remainingHoursLabel": "Remaining hours",
+      "remainingHoursSub": "Engine lifespan",
+      "remainingYearsLabel": "Remaining years",
+      "remainingYearsSub": "Over lifespan"
+    }
+  },
+  "catalog": {
+    "title": "Value Catalog",
+    "subtitle": "Reference of all values accepted by the API.",
+    "loading": "Loading catalog…",
+    "sections": {
+      "vehicle": {
+        "title": "Vehicle",
+        "meta": "{categories} categories · {fuels} fuel types",
+        "categories": "Categories",
+        "fuels": "Fuel types"
+      },
+      "items": {
+        "title": "Items",
+        "meta": "{domains} domains · {conditions} conditions",
+        "conditions": "Conditions",
+        "domainsAndTypes": "Domains and item types"
+      },
+      "realEstate": {
+        "title": "Real Estate",
+        "meta": "{types} types · {dpe} energy ratings",
+        "propertyTypes": "Property types",
+        "dpe": "Energy ratings (DPE)"
+      },
+      "machinery": {
+        "title": "Machinery",
+        "meta": "{categories} categories · {fuels} fuel types",
+        "categories": "Categories",
+        "fuels": "Fuel types"
+      }
+    }
+  },
+  "result": {
+    "manufacturingSaved": "CO2 saved (manufacturing)",
+    "impactLabel": "Impact",
+    "lifeRemaining": "Estimated remaining life",
+    "equivalences": "CO2 equivalences",
+    "usageRemaining": "Remaining usage CO2",
+    "usageRemainingSub": "Over remaining lifespan",
+    "eq": {
+      "trees": "Trees to plant",
+      "treesUnit": "trees/yr",
+      "car": "By car",
+      "flight": "Paris → New York",
+      "beef": "Beef equiv."
+    },
+    "impact": {
+      "excellent": "very positive",
+      "good": "positive",
+      "moderate": "limited",
+      "low": "very limited"
+    },
+    "category": {
+      "excellent": "★ Excellent",
+      "good": "✓ Good",
+      "moderate": "~ Moderate",
+      "low": "↓ Low"
+    }
+  },
+  "enum": {
+    "vehicleCategory": {
+      "city_car": "City car",
+      "supermini": "Supermini",
+      "compact": "Compact",
+      "family": "Family sedan",
+      "executive": "Executive sedan",
+      "suv": "Compact SUV",
+      "large_suv": "Large SUV",
+      "coupe": "Coupe",
+      "convertible": "Convertible",
+      "van": "Van",
+      "minivan": "Minivan",
+      "motorcycle": "Motorcycle",
+      "scooter": "Scooter",
+      "moped": "Moped",
+      "light_truck": "Light truck (3.5–7.5 t)",
+      "medium_truck": "Medium truck (7.5–19 t)",
+      "heavy_truck": "Heavy truck (> 19 t)",
+      "semi_trailer": "Semi-trailer",
+      "minibus": "Minibus (9–16 seats)",
+      "urban_bus": "Urban bus",
+      "articulated_bus": "Articulated bus",
+      "coach": "Coach",
+      "electric_bus": "Electric bus"
+    },
+    "fuelType": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "electric": "Electric",
+      "hybrid": "Hybrid",
+      "lpg": "LPG / CNG",
+      "hydrogen": "Hydrogen"
+    },
+    "itemCondition": {
+      "good": "Good condition",
+      "fair": "Fair condition",
+      "worn": "Worn"
+    },
+    "machineryCategory": {
+      "compact_tractor": "Compact tractor (< 80 hp)",
+      "medium_tractor": "Medium tractor (80–200 hp)",
+      "large_tractor": "Large tractor (> 200 hp)",
+      "combine_harvester": "Combine harvester",
+      "forage_harvester": "Forage harvester",
+      "sprayer": "Self-propelled sprayer",
+      "round_baler": "Round baler",
+      "forklift": "Forklift",
+      "excavator": "Excavator",
+      "wheel_loader": "Wheel loader",
+      "bulldozer": "Bulldozer",
+      "backhoe_loader": "Backhoe loader",
+      "motor_grader": "Motor grader"
+    },
+    "machineryFuelType": {
+      "diesel": "Diesel",
+      "electric": "Electric"
+    }
+  }
+}
