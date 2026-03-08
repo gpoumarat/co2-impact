@@ -20,7 +20,7 @@
 </template>
 
 <script setup lang="ts">
-const calculators = {
+const calculators: Record<string, { to: string }> = {
   vehicle:    { to: '/vehicle' },
   item:       { to: '/item' },
   realEstate: { to: '/real-estate' },
