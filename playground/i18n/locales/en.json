@@ -213,7 +213,7 @@
     "itemCondition": {
       "good": "Good condition",
       "fair": "Fair condition",
-      "worn": "Worn"
+      "worn": "Worn condition"
     },
     "machineryCategory": {
       "compact_tractor": "Compact tractor (< 80 hp)",
@@ -235,7 +235,7 @@
       "electric": "Electric"
     },
     "itemDomain": {
-      "home_appliance": "Home appliance",
+      "home_appliance": "Home appliances",
       "electronics":    "Electronics",
       "furniture":      "Furniture",
       "cycle":          "Cycles"
