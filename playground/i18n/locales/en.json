@@ -239,6 +239,36 @@
       "electronics":    "Electronics",
       "furniture":      "Furniture",
       "cycle":          "Cycles"
+    },
+    "itemType": {
+      "washing_machine":   "Washing machine",
+      "dishwasher":        "Dishwasher",
+      "refrigerator":      "Refrigerator",
+      "freezer":           "Freezer",
+      "clothes_dryer":     "Clothes dryer",
+      "oven_stove":        "Oven / stove",
+      "air_conditioner":   "Air conditioner",
+      "microwave":         "Microwave",
+      "water_heater":      "Water heater",
+      "vacuum_cleaner":    "Vacuum cleaner",
+      "smartphone":        "Smartphone",
+      "laptop":            "Laptop",
+      "desktop_computer":  "Desktop computer",
+      "tablet":            "Tablet",
+      "small_television":  "Television < 40\"",
+      "large_television":  "Television ≥ 40\"",
+      "game_console":      "Game console",
+      "imprimante":        "Printer",
+      "sofa":              "Sofa",
+      "dining_set":        "Dining table + chairs",
+      "bed_mattress":      "Bed + mattress",
+      "wardrobe":          "Wardrobe",
+      "desk":              "Desk",
+      "office_chair":      "Office chair",
+      "bicycle":           "Bicycle",
+      "e_bike":            "Electric bike",
+      "electric_scooter":  "Electric scooter",
+      "electric_moped":    "Electric moped"
     }
   }
 }
