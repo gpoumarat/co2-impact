@@ -233,6 +233,12 @@
     "machineryFuelType": {
       "diesel": "Diesel",
       "electric": "Électrique"
+    },
+    "itemDomain": {
+      "home_appliance": "Électroménager",
+      "electronics":    "Électronique",
+      "furniture":      "Mobilier",
+      "cycle":          "Cycles"
     }
   }
 }
