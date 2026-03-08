@@ -77,8 +77,12 @@
                 <span
                   v-for="t in catalog.items.byDomain[domain] ?? []"
                   :key="t"
-                  class="px-1.5 py-0.5 bg-white border border-agora-border rounded text-xs font-mono text-agora-muted"
-                >{{ t }}</span>
+                  class="px-1.5 py-0.5 bg-white border border-agora-border rounded text-xs"
+                  style="color:#1C2431"
+                >
+                  <span class="font-mono text-agora-muted">{{ t }}</span>
+                  <span class="ml-1">{{ labelFor('itemType', t) }}</span>
+                </span>
               </div>
             </div>
           </div>
