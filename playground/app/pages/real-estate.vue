@@ -51,7 +51,7 @@
       <p class="text-sm text-red-600">{{ error }}</p>
     </div>
 
-    <ResultCard v-if="result" :result="result">
+    <ResultCard v-if="resultForCard" :result="resultForCard">
       <div class="p-3 rounded border border-agora-border bg-agora-bg flex items-center justify-between">
         <div>
           <p class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('realEstate.result.annualCO2Label') }}</p>
@@ -77,6 +77,11 @@ const dpeLabels = ref<string[]>([]);
 const loading = ref(false);
 const error = ref<string | null>(null);
 const result = ref<RealEstateCO2Result | null>(null);
+const resultForCard = computed(() =>
+  result.value
+    ? { ...result.value, manufacturingCO2SavedKg: result.value.constructionCO2SavedKg, remainingUsageCO2Kg: result.value.annualEnergyCO2Kg }
+    : null
+);
 
 const form = reactive({ propertyType: '', surfaceM2: 80, yearOfConstruction: 1980, dpeLabel: '' });
 
