@@ -20,7 +20,7 @@
       <!-- Life remaining bar -->
       <div>
         <div class="flex justify-between items-center mb-2">
-          <span class="text-xs font-bold uppercase tracking-widest" style="color:#555">{{ $t('result.lifeRemaining') }}</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('result.lifeRemaining') }}</span>
           <span class="text-sm font-bold" :class="valueClass">{{ result.percentLifeRemaining.toFixed(0) }}%</span>
         </div>
         <div class="w-full bg-agora-bg rounded-full h-2 overflow-hidden">
@@ -47,8 +47,8 @@
             class="p-4 rounded-lg border border-agora-border bg-white"
           >
             <div>
-              <p class="text-sm font-bold leading-none" style="color:#222">{{ eq.value }}</p>
-              <p class="text-xs mt-0.5" style="color:#555">{{ eq.label }}</p>
+              <p class="text-sm font-bold leading-none text-agora-dark">{{ eq.value }}</p>
+              <p class="text-xs mt-0.5 text-agora-muted">{{ eq.label }}</p>
             </div>
           </div>
         </div>
@@ -57,8 +57,8 @@
       <!-- CO2 usage remaining -->
       <div class="flex items-center justify-between p-3 rounded border" :class="usageBorderClass">
         <div>
-          <p class="text-xs font-bold uppercase tracking-widest" style="color:#555">{{ $t('result.usageRemaining') }}</p>
-          <p class="text-xs mt-0.5" style="color:#555">{{ $t('result.usageRemainingSub') }}</p>
+          <p class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('result.usageRemaining') }}</p>
+          <p class="text-xs mt-0.5 text-agora-muted">{{ $t('result.usageRemainingSub') }}</p>
         </div>
         <p class="text-base font-bold" :class="valueClass">{{ formatKg(result.remainingUsageCO2Kg) }}</p>
       </div>

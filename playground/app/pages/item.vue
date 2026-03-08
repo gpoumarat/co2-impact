@@ -1,5 +1,5 @@
 <template>
-  <div class="max-w-2xl mx-auto">
+  <div class="max-w-2xl">
     <nav class="flex items-center gap-2 text-xs text-agora-muted mb-5">
       <NuxtLink to="/" class="hover:text-agora-blue transition-colors">{{ $t('breadcrumb.home') }}</NuxtLink>
       <span>/</span>
@@ -7,9 +7,7 @@
     </nav>
 
     <div class="mb-6">
-      <div class="flex items-center gap-3 mb-2">
-        <h1 class="text-xl font-black tracking-tight text-agora-dark">{{ $t('item.title') }}</h1>
-      </div>
+      <h1 class="text-xl font-black tracking-tight mb-2 text-agora-dark">{{ $t('item.title') }}</h1>
       <p class="text-sm text-agora-muted">{{ $t('item.subtitle') }}</p>
     </div>
 
@@ -50,7 +48,10 @@
       </form>
     </div>
 
-    <p v-if="error" class="text-red-600 bg-red-50 border border-red-200 rounded-lg p-3 mb-4 text-sm">{{ error }}</p>
+    <div v-if="error" class="mt-4 p-4 rounded-lg border border-red-200 bg-red-50 flex items-start gap-3">
+      <span class="text-red-500 text-lg shrink-0">⚠</span>
+      <p class="text-sm text-red-600">{{ error }}</p>
+    </div>
 
     <ResultCard v-if="result" :result="result">
       <div class="mt-4 bg-white border border-agora-border rounded-lg p-4 text-sm text-gray-600 flex justify-between">
@@ -66,7 +67,6 @@ import type { ItemCO2Result } from '@co2-impact/sdk';
 
 useHead({ title: 'Objet — CO2 Impact' });
 
-const { t } = useI18n();
 const { toOptions, labelFor } = useCatalogLabels();
 const api = useApi();
 const currentYear = new Date().getFullYear();

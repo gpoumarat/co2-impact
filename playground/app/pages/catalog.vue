@@ -7,9 +7,7 @@
     </nav>
 
     <div class="mb-6">
-      <div class="flex items-center gap-3 mb-2">
-        <h1 class="text-xl font-black tracking-tight text-agora-dark">{{ $t('catalog.title') }}</h1>
-      </div>
+      <h1 class="text-xl font-black tracking-tight mb-2 text-agora-dark">{{ $t('catalog.title') }}</h1>
       <p class="text-sm text-agora-muted">{{ $t('catalog.subtitle') }}</p>
     </div>
 
