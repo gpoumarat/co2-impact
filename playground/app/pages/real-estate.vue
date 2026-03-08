@@ -7,19 +7,11 @@
     </nav>
 
     <div class="mb-6">
-      <div class="flex items-center gap-3 mb-2">
-        <div class="w-9 h-9 rounded-lg flex items-center justify-center text-xl" style="background:#FEF3E7">🏠</div>
-        <h1 class="text-xl font-black tracking-tight" style="color:#1C2431">{{ $t('realEstate.title') }}</h1>
-      </div>
+      <h1 class="text-xl font-black tracking-tight mb-2" style="color:#1C2431">{{ $t('realEstate.title') }}</h1>
       <p class="text-sm text-agora-muted">{{ $t('realEstate.subtitle') }}</p>
     </div>
 
-    <div class="card">
-      <div class="flex items-center justify-between mb-5 pb-4 border-b border-agora-border">
-        <p class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('common.params') }}</p>
-        <span class="badge badge-blue">🏠 {{ $t('nav.realEstate') }}</span>
-      </div>
-
+    <div class="bg-white rounded-lg border border-agora-border p-6">
       <form @submit.prevent="calculate">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
           <div>
