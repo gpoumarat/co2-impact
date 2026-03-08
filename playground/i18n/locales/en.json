@@ -269,6 +269,12 @@
       "e_bike":            "Electric bike",
       "electric_scooter":  "Electric scooter",
       "electric_moped":    "Electric moped"
+    },
+    "realEstateType": {
+      "apartment":  "Apartment",
+      "house":      "House",
+      "office":     "Office",
+      "commercial": "Commercial space"
     }
   }
 }
