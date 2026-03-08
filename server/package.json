@@ -9,10 +9,10 @@
   },
   "dependencies": {
     "@co2-impact/vehicle": "file:..",
-    "@hono/node-server": "^1.13.0",
+    "@hono/node-server": "^1.19.10",
     "@hono/zod-validator": "^0.4.0",
     "@scalar/hono-api-reference": "^0.9.45",
-    "hono": "^4.6.0",
+    "hono": "^4.12.5",
     "zod": "^3.23.0"
   },
   "devDependencies": {
