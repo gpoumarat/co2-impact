@@ -81,7 +81,7 @@ export default defineConfig({
     'sidebar-logo':        'flex items-center gap-2 mb-8 px-3 text-agora-blue font-bold text-lg',
     'sidebar-nav':         'flex flex-col gap-1 flex-1',
     'sidebar-link':        'flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-agora-muted hover:bg-agora-blueLight hover:text-agora-blue transition-colors w-full text-left',
-    'sidebar-link-active': 'font-semibold text-agora-blue bg-agora-blueLight',
+    'sidebar-link-active': 'sidebar-link font-semibold text-agora-blue bg-agora-blueLight',
     'sidebar-footer':      'mt-auto pt-4 border-t border-agora-border',
     'app-content':         'flex-1 min-h-screen bg-agora-bg py-8 px-8 overflow-y-auto',
   },
