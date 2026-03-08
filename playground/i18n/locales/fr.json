@@ -10,7 +10,6 @@
       "apiHealth": "🔌 Santé de l'API",
       "openapi": "📄 OpenAPI Spec",
       "copyright": "© {year} CO2 Impact — Playground",
-      "inspired": "Inspiré de"
     }
   },
   "nav": {
@@ -115,7 +114,8 @@
       "remainingHoursLabel": "Heures restantes",
       "remainingHoursSub": "Durée de vie moteur",
       "remainingYearsLabel": "Années restantes",
-      "remainingYearsSub": "Sur la durée de vie"
+      "remainingYearsSub": "Sur la durée de vie",
+    "remainingYearsUnit": "ans"
     }
   },
   "catalog": {
@@ -179,19 +179,18 @@
   "enum": {
     "vehicleCategory": {
       "city_car": "Citadine",
-      "supermini": "Petite berline",
-      "compact": "Compacte",
-      "family": "Berline familiale",
-      "executive": "Grande berline",
-      "suv": "SUV compact",
+      "compact_sedan": "Berline compacte",
+      "family_sedan": "Berline familiale",
+      "compact_suv": "SUV compact",
       "large_suv": "Grand SUV",
-      "coupe": "Coupé",
-      "convertible": "Cabriolet",
-      "van": "Fourgonnette",
-      "minivan": "Monospace",
-      "motorcycle": "Moto",
-      "scooter": "Scooter",
-      "moped": "Cyclomoteur",
+      "light_van": "Fourgonnette légère",
+      "medium_van": "Fourgonnette moyenne",
+      "light_motorcycle": "Moto légère",
+      "medium_motorcycle": "Moto moyenne",
+      "heavy_motorcycle": "Grosse moto",
+      "electric_compact": "Compacte électrique",
+      "electric_family": "Berline électrique",
+      "electric_suv": "SUV électrique",
       "light_truck": "Porteur léger (3,5–7,5 t)",
       "medium_truck": "Porteur moyen (7,5–19 t)",
       "heavy_truck": "Porteur lourd (> 19 t)",

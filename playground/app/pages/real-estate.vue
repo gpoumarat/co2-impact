@@ -3,11 +3,11 @@
     <nav class="flex items-center gap-2 text-xs text-agora-muted mb-5">
       <NuxtLink to="/" class="hover:text-agora-blue transition-colors">{{ $t('breadcrumb.home') }}</NuxtLink>
       <span>/</span>
-      <span style="color:#1C2431">{{ $t('nav.realEstate') }}</span>
+      <span class="text-agora-dark">{{ $t('nav.realEstate') }}</span>
     </nav>
 
     <div class="mb-6">
-      <h1 class="text-xl font-black tracking-tight mb-2" style="color:#1C2431">{{ $t('realEstate.title') }}</h1>
+      <h1 class="text-xl font-black tracking-tight mb-2 text-agora-dark">{{ $t('realEstate.title') }}</h1>
       <p class="text-sm text-agora-muted">{{ $t('realEstate.subtitle') }}</p>
     </div>
 
@@ -57,7 +57,7 @@
           <p class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('realEstate.result.annualCO2Label') }}</p>
           <p class="text-xs text-agora-muted mt-0.5">{{ $t('realEstate.result.annualCO2Sub') }}</p>
         </div>
-        <p class="text-sm font-bold" style="color:#1C2431">{{ Math.round(result.annualEnergyCO2Kg).toLocaleString() }} {{ $t('realEstate.result.annualCO2Unit') }}</p>
+        <p class="text-sm font-bold text-agora-dark">{{ Math.round(result.annualEnergyCO2Kg).toLocaleString() }} {{ $t('realEstate.result.annualCO2Unit') }}</p>
       </div>
     </ResultCard>
   </div>

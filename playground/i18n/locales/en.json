@@ -10,7 +10,6 @@
       "apiHealth": "🔌 API Health",
       "openapi": "📄 OpenAPI Spec",
       "copyright": "© {year} CO2 Impact — Playground",
-      "inspired": "Inspired by"
     }
   },
   "nav": {
@@ -115,7 +114,8 @@
       "remainingHoursLabel": "Remaining hours",
       "remainingHoursSub": "Engine lifespan",
       "remainingYearsLabel": "Remaining years",
-      "remainingYearsSub": "Over lifespan"
+      "remainingYearsSub": "Over lifespan",
+    "remainingYearsUnit": "yrs"
     }
   },
   "catalog": {
@@ -179,19 +179,18 @@
   "enum": {
     "vehicleCategory": {
       "city_car": "City car",
-      "supermini": "Supermini",
-      "compact": "Compact",
-      "family": "Family sedan",
-      "executive": "Executive sedan",
-      "suv": "Compact SUV",
+      "compact_sedan": "Compact sedan",
+      "family_sedan": "Family sedan",
+      "compact_suv": "Compact SUV",
       "large_suv": "Large SUV",
-      "coupe": "Coupe",
-      "convertible": "Convertible",
-      "van": "Van",
-      "minivan": "Minivan",
-      "motorcycle": "Motorcycle",
-      "scooter": "Scooter",
-      "moped": "Moped",
+      "light_van": "Light van",
+      "medium_van": "Medium van",
+      "light_motorcycle": "Light motorcycle",
+      "medium_motorcycle": "Medium motorcycle",
+      "heavy_motorcycle": "Heavy motorcycle",
+      "electric_compact": "Electric compact",
+      "electric_family": "Electric family",
+      "electric_suv": "Electric SUV",
       "light_truck": "Light truck (3.5–7.5 t)",
       "medium_truck": "Medium truck (7.5–19 t)",
       "heavy_truck": "Heavy truck (> 19 t)",

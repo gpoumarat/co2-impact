@@ -3,11 +3,11 @@
     <nav class="flex items-center gap-2 text-xs text-agora-muted mb-5">
       <NuxtLink to="/" class="hover:text-agora-blue transition-colors">{{ $t('breadcrumb.home') }}</NuxtLink>
       <span>/</span>
-      <span style="color:#1C2431">{{ $t('nav.vehicle') }}</span>
+      <span class="text-agora-dark">{{ $t('nav.vehicle') }}</span>
     </nav>
 
     <div class="mb-6">
-      <h1 class="text-xl font-black tracking-tight mb-2" style="color:#1C2431">{{ $t('vehicle.title') }}</h1>
+      <h1 class="text-xl font-black tracking-tight mb-2 text-agora-dark">{{ $t('vehicle.title') }}</h1>
       <p class="text-sm text-agora-muted">{{ $t('vehicle.subtitle') }}</p>
     </div>
 
@@ -57,7 +57,7 @@
           <p class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('vehicle.result.remainingKmLabel') }}</p>
           <p class="text-xs text-agora-muted mt-0.5">{{ $t('vehicle.result.remainingKmSub') }}</p>
         </div>
-        <p class="text-sm font-bold" style="color:#1C2431">{{ result.remainingLifeKm.toLocaleString() }} km</p>
+        <p class="text-sm font-bold text-agora-dark">{{ result.remainingLifeKm.toLocaleString() }} km</p>
       </div>
     </ResultCard>
   </div>
@@ -68,7 +68,6 @@ import type { VehicleCO2Result } from '@co2-impact/sdk';
 
 useHead({ title: 'Véhicule — CO2 Impact' });
 
-const { t } = useI18n();
 const { toOptions } = useCatalogLabels();
 const api = useApi();
 const currentYear = new Date().getFullYear();
