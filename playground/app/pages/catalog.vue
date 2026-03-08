@@ -169,4 +169,12 @@ function dpeClass(label: string): string {
   const map: Record<string, string> = {
     A: 'badge-green',
     B: 'badge-green',
-    C: '
+    C: 'badge-blue',
+    D: 'badge-blue',
+    E: 'badge-orange',
+    F: 'badge-orange',
+    G: 'bg-red-50 text-red-700 border border-red-200',
+  };
+  return map[label] ?? 'badge-gray';
+}
+</script>
