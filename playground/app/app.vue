@@ -9,7 +9,7 @@
       </div>
 
       <!-- Nav -->
-      <nav class="sidebar-nav">
+      <nav class="sidebar-nav" aria-label="Main navigation">
         <NuxtLink to="/" exact-active-class="sidebar-link-active" class="sidebar-link">
           {{ $t('nav.home') }}
         </NuxtLink>
@@ -34,13 +34,14 @@
       <div class="sidebar-footer">
         <div class="flex gap-2">
           <button
-            v-for="locale in availableLocales"
-            :key="locale.code"
+            v-for="lc in locales"
+            :key="lc.code"
+            :aria-pressed="lc.code === locale"
             class="text-xs px-2 py-1 rounded transition-colors"
-            :class="locale.code === currentLocale ? 'bg-agora-blueLight text-agora-blue font-semibold' : 'text-agora-muted hover:text-agora-blue'"
-            @click="setLocale(locale.code)"
+            :class="lc.code === locale ? 'bg-agora-blueLight text-agora-blue font-semibold' : 'text-agora-muted hover:text-agora-blue'"
+            @click="setLocale(lc.code)"
           >
-            {{ locale.code.toUpperCase() }}
+            {{ lc.code.toUpperCase() }}
           </button>
         </div>
       </div>
@@ -55,6 +56,4 @@
 
 <script setup lang="ts">
 const { locale, locales, setLocale } = useI18n()
-const currentLocale = computed(() => locale.value)
-const availableLocales = computed(() => locales.value)
 </script>
