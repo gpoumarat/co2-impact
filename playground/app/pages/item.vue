@@ -3,23 +3,17 @@
     <nav class="flex items-center gap-2 text-xs text-agora-muted mb-5">
       <NuxtLink to="/" class="hover:text-agora-blue transition-colors">{{ $t('breadcrumb.home') }}</NuxtLink>
       <span>/</span>
-      <span style="color:#1C2431">{{ $t('nav.item') }}</span>
+      <span class="text-agora-dark">{{ $t('nav.item') }}</span>
     </nav>
 
     <div class="mb-6">
       <div class="flex items-center gap-3 mb-2">
-        <div class="w-9 h-9 rounded-lg flex items-center justify-center text-xl" style="background:#f0f0ff">📦</div>
-        <h1 class="text-xl font-black tracking-tight" style="color:#1C2431">{{ $t('item.title') }}</h1>
+        <h1 class="text-xl font-black tracking-tight text-agora-dark">{{ $t('item.title') }}</h1>
       </div>
       <p class="text-sm text-agora-muted">{{ $t('item.subtitle') }}</p>
     </div>
 
-    <div class="card mb-6">
-      <div class="flex items-center justify-between mb-5 pb-4 border-b border-agora-border">
-        <p class="text-xs font-bold uppercase tracking-widest text-agora-muted">{{ $t('common.params') }}</p>
-        <span class="badge badge-blue">📦 {{ $t('nav.item') }}</span>
-      </div>
-
+    <div class="bg-white rounded-lg border border-agora-border p-6 mb-6">
       <form @submit.prevent="calculate">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
           <div>
@@ -59,7 +53,7 @@
     <p v-if="error" class="text-red-600 bg-red-50 border border-red-200 rounded-lg p-3 mb-4 text-sm">{{ error }}</p>
 
     <ResultCard v-if="result" :result="result">
-      <div class="mt-4 p-3 bg-gray-50 rounded-lg text-sm text-gray-600 flex justify-between">
+      <div class="mt-4 bg-white border border-agora-border rounded-lg p-4 text-sm text-gray-600 flex justify-between">
         <span>{{ $t('item.result.remainingLifeLabel') }}</span>
         <span class="font-medium">{{ result.remainingLifeYears.toFixed(1) }} {{ $t('item.result.remainingLifeUnit') }}</span>
       </div>
